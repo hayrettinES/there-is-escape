@@ -1,0 +1,8 @@
+build/
+dist/
+out/
+nbproject/private/
+*.class
+*.jar
+# soundtrack files are not part of the repo (copyright + size)
+src/res/*.wav
